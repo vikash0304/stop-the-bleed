@@ -37,6 +37,10 @@ public class User {
 		this.address = address;
 		this.dateOfBirth = dateOfBirth;
 	}
+	
+	public String getName() {
+		return "User [firstName=" + firstName + ", LastName=" + LastName + "]";
+	}
 
 	public String getFirstName() {
 		return firstName;
